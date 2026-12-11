@@ -35,13 +35,13 @@ jobs:
           packages: 'platform-tools'
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build web bundle
         run: npm run build
 
       - name: Install Capacitor Android
-        run: npm install @capacitor/core @capacitor/cli @capacitor/android
+        run: npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
 
       - name: Optional server URL injection for live API routes
         if: ${{ inputs.server_url != '' }}
