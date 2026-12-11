@@ -1,0 +1,6 @@
+{
+  "name": "NIQ",
+  "description": "NIQ is a modern social networking app featuring photo and video feeds, 24-hour expiring stories, short-form vertical reels, real-time private and group messaging, and a dedicated Virtual Stats studio.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
